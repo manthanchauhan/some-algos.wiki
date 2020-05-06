@@ -32,3 +32,4 @@
         // a and b are equal
     }
     ```
+9. Number of digits in a number is, `floor(logb(x) + 1)`, where b is the base of number system.
